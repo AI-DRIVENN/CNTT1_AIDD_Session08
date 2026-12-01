@@ -1,0 +1,13 @@
+[
+  { "date": "2026-10-01", "name": "Linh", "amount": 100000, "note": "Quỹ tháng 10" },
+  { "date": "2026-10-02", "name": "Nam", "amount": 100000, "note": "Quỹ tháng 10" },
+  { "date": "2026-10-03", "name": "Bình", "amount": 100000, "note": "Quỹ tháng 10" },
+  { "date": "2026-10-03", "name": "Hà", "amount": 100000, "note": "Quỹ tháng 10" },
+  { "date": "2026-10-05", "name": "An", "amount": 100000, "note": "Quỹ tháng 10" },
+  { "date": "2026-10-20", "name": "Linh", "amount": -80000, "note": "Chi: mua nước họp nhóm" },
+  { "date": "2026-11-01", "name": "Linh", "amount": 150000, "note": "Quỹ tháng 11, nộp dư 50.000" },
+  { "date": "2026-11-03", "name": "bình ", "amount": 50000, "note": "Nộp trước một nửa" },
+  { "date": "2026-11-12", "name": "Hà", "amount": 50000, "note": "Quỹ tháng 11" },
+  { "date": "2026-11-20", "name": "Bình", "amount": 50000, "note": "Nộp nốt" },
+  { "date": "2026-11-25", "name": "Linh", "amount": -120000, "note": "Chi: bánh sinh nhật Hà" }
+]

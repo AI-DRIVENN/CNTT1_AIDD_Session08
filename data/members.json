@@ -1,0 +1,7 @@
+[
+  { "name": "Linh", "active": true, "note": "Trưởng nhóm, giữ quỹ" },
+  { "name": "Nam", "active": true },
+  { "name": "Bình", "active": true },
+  { "name": "Hà", "active": true },
+  { "name": "An", "active": false, "note": "Rời nhóm từ 01/11/2026" }
+]

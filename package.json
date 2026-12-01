@@ -1,0 +1,9 @@
+{
+  "name": "group-fund",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sổ quỹ nhóm chị Linh: xem thu chi theo tháng ở dòng lệnh (Node, không dùng gói ngoài)",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  }
+}
