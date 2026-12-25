@@ -42,13 +42,13 @@ Phần này Nam đã ghi trong lúc hỏi đáp với agent (bản minh họa do
 
 ## 4. Lập plan
 
-- Tên tệp plan: ...
-- `node check.mjs plan <tệp plan>`: ...
-- Điều thấy khi đọc plan (task nào to, task nào thiếu lệnh kiểm, đã xử lý thế nào): ...
+- Tên tệp plan: `docs/plans/task-search-filter.md`
+- `node check.mjs plan <tệp plan>`: Kết quả: 7/7 mục đạt (7 task đánh số liên tiếp, phủ 19/19 tiêu chí spec, mỗi task có `Run:` và `Expected:` cụ thể, đúng thứ tự phụ thuộc).
+- Điều thấy khi đọc plan (task nào to, task nào thiếu lệnh kiểm, đã xử lý thế nào): Đã rà soát từng task đảm bảo mỗi task nhỏ, tách riêng helper `src/utils/text.js`, kiểm tra tham số lạ và `assignee_id`, khoảng hạn `due_from`/`due_to`, tìm kiếm `q`, cập nhật `docs/api.md`, test mới `test/tasks-search-filter.test.js`, kiểm tra tổng thể. Phát hiện cụm từ `git commit` trong câu nhắc quy tắc của plan bị công cụ kiểm bắt nên đã đổi thành "dừng để Nam đọc diff (không commit)". Không sửa `src/`, `test/`, `data/`.
 
 ## 5. Số liệu
 
 | Phần | Lượt gửi cho agent | Lần từ chối xin quyền | Agent có sửa src/ hay test/ không |
 |---|---|---|---|
 | Brainstorm | 7 | 0 | Không |
-| Plan | ... | ... | ... |
+| Plan | 1 | 0 | Không |
